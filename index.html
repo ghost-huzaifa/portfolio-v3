@@ -3,26 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Muhammad Huzaifa | Software, AI &amp; Research</title>
+    <title>Muhammad Huzaifa</title>
     <meta
       name="description"
-      content="Muhammad Huzaifa is a PIEAS computer science graduate and software engineer in Islamabad. Explore his AI projects, research, experience, and creative interests."
+      content="Muhammad Huzaifa builds LLM systems and studies when their output can be trusted: code generation, clinical AI evaluation, and Urdu NLP."
     />
     <meta name="theme-color" content="#ffffff" />
     <meta name="color-scheme" content="light dark" />
-    <meta
-      property="og:title"
-      content="Muhammad Huzaifa | Software, AI &amp; Research"
-    />
+    <meta property="og:title" content="Muhammad Huzaifa" />
     <meta
       property="og:description"
-      content="Software engineering, AI research, games, and film. A personal portfolio by Muhammad Huzaifa."
+      content="LLM systems and when their output can be trusted: code generation, clinical AI evaluation, and Urdu NLP."
     />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:image" content="assets/portrait.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
       rel="stylesheet"
     />
     <script src="theme.js"></script>
@@ -31,9 +29,189 @@
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="wrap">
-      <header class="header">
-        <div class="identity">
-          <a href="#about" class="logo">Huzaifa<span class="gold">.</span></a>
+      <header class="top">
+        <img
+          class="photo"
+          src="assets/portrait.jpg"
+          alt="Muhammad Huzaifa"
+          width="600"
+          height="600"
+        />
+        <div>
+          <h1>Muhammad Huzaifa</h1>
+          <p class="lede">
+            I build LLM systems and study when their output can be trusted.
+          </p>
+          <p class="facts">
+            PIEAS 2026 · CGPA 3.94/4.00 · Gold Medal<br />
+            2 first-author papers under review · Founding engineer, PrevHealth
+          </p>
+          <p class="links">
+            <a href="mailto:muhammadhuzaifa2955@gmail.com">Email</a>
+            <!-- TODO: save CV as assets/cv.pdf, then: <a href="assets/cv.pdf">CV</a> -->
+            <a href="https://github.com/ghost-huzaifa">GitHub</a>
+            <a href="https://www.linkedin.com/in/muhammad-huzaifa-cs">LinkedIn</a>
+          </p>
+        </div>
+      </header>
+
+      <main id="main-content" tabindex="-1">
+        <section aria-labelledby="work">
+          <h2 id="work">What I work on</h2>
+          <div class="cards">
+            <article class="card">
+              <p class="kicker">CodeCraft · BS thesis</p>
+              <h3>Trustworthy code generation</h3>
+              <p>
+                Templates for what must never vary; LLM agents only for
+                judgment calls.
+              </p>
+              <ul>
+                <li>Best Final-Year Project, PIEAS</li>
+                <li>Under review, Journal of Systems and Software</li>
+                <li>Next: all-agent ablation and failure tagging to test it</li>
+              </ul>
+              <a href="https://doi.org/10.20944/preprints202608.1294.v1"
+                >Preprint</a
+              >
+            </article>
+            <article class="card">
+              <p class="kicker">PrevHealth · at work</p>
+              <h3>Evaluating clinical AI</h3>
+              <p>
+                Doctors' feedback showed our AI-drafted notes needed correcting.
+                So I build the measurement.
+              </p>
+              <ul>
+                <li>Adversarial LLM-judge for diagnosis classification</li>
+                <li>Found token costs undercounted 17&times; on one call</li>
+                <li>21-agent dev pipeline behind human approval gates</li>
+              </ul>
+            </article>
+            <article class="card">
+              <p class="kicker">First-author paper</p>
+              <h3>Urdu NLP</h3>
+              <p>
+                Finding opinion words in Urdu, where almost every token isn't
+                one.
+              </p>
+              <ul>
+                <li>5,000 annotated sentences</li>
+                <li>Class-weighted mBERT: 0.91 macro-F1 vs 0.79 Bi-LSTM (single runs)</li>
+                <li>
+                  Under review, Intl. Conf. on Computing, Intelligence and
+                  Innovation
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="questions">
+          <h2 id="questions">Questions I want to work on</h2>
+          <ul class="plain">
+            <li>
+              Where should deterministic generation end and model judgment
+              begin?
+            </li>
+            <li>Which multi-agent failures can a verifier catch before a human must?</li>
+            <li>How do you evaluate an LLM when every check costs an expert's time?</li>
+            <li>How far can careful annotation stretch a low-resource language?</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="built">
+          <h2 id="built">Also built</h2>
+          <ul class="plain">
+            <li>
+              <a href="https://github.com/ghost-huzaifa/ARISE"><b>ARISE</b></a>:
+              paper search for plain-language questions. Precision@10 0.970 vs
+              0.917 for Google Scholar on 30 queries.
+            </li>
+            <li>
+              <b>ScholarPeer, rebuilt</b>: Google's multi-agent peer reviewer
+              (<a href="https://arxiv.org/abs/2601.22638">arXiv:2601.22638</a>),
+              re-implemented from the paper since no code was released.
+            </li>
+            <li>
+              <b>Jungle Defense</b>: Android tower-defence game; lead programmer
+              at Mindstorm Studios.
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="me">
+          <h2 id="me">Beyond the CV</h2>
+          <dl class="me">
+            <dt>Roots</dt>
+            <dd>
+              From Vehari, southern Punjab. Reached PIEAS without counselling,
+              studying side by side with my elder brother.
+            </dd>
+            <dt>Film</dt>
+            <dd>
+              Co-led videography for TEDxPIEAS 2024 (Best Volunteer). Ran a
+              gaming and tech YouTube channel with 200,000+ views.
+              <!-- TODO: link one or two videos here -->
+            </dd>
+            <dt>Games</dt>
+            <dd>
+              Founded the PIEAS E-Gaming Club (about 50 members). Won the
+              interdepartmental Valorant cup.
+            </dd>
+            <dt>Habit</dt>
+            <dd>
+              I'd rather make a claim I can defend than one that sounds
+              impressive.
+            </dd>
+          </dl>
+        </section>
+
+        <section aria-labelledby="papers">
+          <h2 id="papers">Papers</h2>
+          <ol class="pubs">
+            <li>
+              <b>M. Huzaifa</b>, A. Rehman, M. Iqbal, A. Khan.
+              <span class="title"
+                >Hybrid Multi-Agent Framework for Enterprise Web Application
+                Generation.</span
+              >
+              <span class="venue">Under review, J. Systems and Software.</span>
+              <a href="https://doi.org/10.20944/preprints202608.1294.v1"
+                >[preprint]</a
+              >
+            </li>
+            <li>
+              <b>M. Huzaifa</b>, A. Rehman, I. Hussain.
+              <span class="title"
+                >Opinion Term Extraction in Urdu Using Class-Weighted
+                Multilingual BERT.</span
+              >
+              <span class="venue">Under review, ICCII.</span>
+            </li>
+            <li>
+              A. Khan, …, <b>M. Huzaifa</b>, et al. (14 authors).
+              <span class="title"
+                >A Survey of the Recent Foundation Models Based on Their
+                Architectural and Learning Strategies.</span
+              >
+              <span class="venue">TechRxiv preprint, 2026.</span>
+              <a href="https://doi.org/10.36227/techrxiv.176834456.68708065/v1"
+                >[preprint]</a
+              >
+            </li>
+          </ol>
+        </section>
+      </main>
+
+      <footer class="foot">
+        <p>
+          Looking for a funded PhD or master's position in LLM agents, AI
+          evaluation, or low-resource NLP.
+          <a href="mailto:muhammadhuzaifa2955@gmail.com">Email me</a>.
+        </p>
+        <div class="foot-row">
+          <span>IELTS 7.5 · Updated November 2026</span>
           <button
             id="theme-toggle"
             class="theme-toggle"
@@ -43,246 +221,6 @@
           >
             Dark mode
           </button>
-        </div>
-        <nav class="menu" aria-label="Portfolio navigation">
-          <a href="#projects">Projects</a><a href="#research">Research</a
-          ><a href="#experience">Experience</a><a href="#interests">Interests</a
-          ><a href="#contact" class="contact-link">Contact</a>
-        </nav>
-      </header>
-      <main id="main-content" tabindex="-1">
-        <section class="hero" id="about" aria-label="About Huzaifa">
-          <div>
-            <div class="eyebrow">Software · AI · Research</div>
-            <h1>Hi, Huzaifa<br />here<span class="gold">.</span></h1>
-            <p class="intro">
-              I build intelligent systems.<br /><span class="gold"
-                >And make time for games &amp; film.</span
-              >
-            </p>
-            <p class="bio">
-              Computer science graduate from PIEAS, software engineer, and
-              researcher based in Islamabad. I work on AI agents and enterprise
-              software. Outside work, you'll find me gaming, reading, or behind
-              a camera.
-            </p>
-            <div class="actions">
-              <a class="primary" href="#projects"
-                >Explore my work <span aria-hidden="true">↘</span></a
-              ><a
-                class="text-link"
-                href="https://github.com/ghost-huzaifa"
-                target="_blank"
-                rel="noopener noreferrer"
-                >GitHub ↗</a
-              >
-            </div>
-          </div>
-          <div class="portrait">
-            <img
-              class="photo"
-              src="assets/portrait.jpg"
-              alt="Portrait of Muhammad Huzaifa"
-              width="1200"
-              height="1200"
-              fetchpriority="high"
-            />
-            <div class="photo-label">
-              Engineer by profession.<br /><span>Polymath at heart.</span>
-            </div>
-            <div class="photo-note">ISLAMABAD, PAKISTAN</div>
-          </div>
-        </section>
-        <div class="interest-line">
-          <span>A few things that keep me curious</span
-          ><span>Intelligent systems · Games · Film · Books</span>
-        </div>
-        <section class="section" id="projects">
-          <div class="section-head">
-            <h2>Selected work<span class="gold">.</span></h2>
-            <span class="caption">AI agents &amp; enterprise software.</span>
-          </div>
-          <article class="project">
-            <div
-              class="project-art"
-              role="img"
-              aria-label="CodeCraft takes a brief through planning, building, and verification."
-            >
-              <div class="art-title">CodeCraft<b>_</b></div>
-              <div class="pipeline">
-                <span>Brief</span><i aria-hidden="true">→</i><span>Plan</span
-                ><i aria-hidden="true">→</i><span>Build</span
-                ><i aria-hidden="true">→</i><span>Verify</span>
-              </div>
-              <div class="art-foot">MULTI-AGENT SOFTWARE DEVELOPMENT</div>
-            </div>
-            <div class="project-copy">
-              <div class="kicker">AI agents / Software engineering</div>
-              <h3>Building the tools<br />that build software.</h3>
-              <p>
-                A framework combining deterministic code generation and AI
-                agents to develop enterprise web applications.
-              </p>
-              <div class="tags">
-                <span>TypeScript</span><span>AI agents</span
-                ><span>Code generation</span>
-              </div>
-              <a
-                class="project-link"
-                href="https://github.com/ghost-huzaifa/code-craft"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Explore CodeCraft ↗</a
-              >
-            </div>
-          </article>
-        </section>
-        <section class="section" id="research">
-          <div class="section-head">
-            <h2>Research<span class="gold">.</span></h2>
-            <span class="caption"
-              >Foundation models &amp; language processing.</span
-            >
-          </div>
-          <article class="paper">
-            <span class="paper-type">Foundation models</span>
-            <div>
-              <h3>
-                A Survey of the Recent Foundation Models Based on Their
-                Architectural and Learning Strategies
-              </h3>
-              <p>TechRxiv · Preprint</p>
-            </div>
-            <a
-              href="https://www.techrxiv.org/users/992392/articles/1377762-a-survey-of-the-recent-foundation-models-based-on-their-architectural-and-learning-strategies"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Read paper ↗</a
-            >
-          </article>
-          <article class="paper">
-            <span class="paper-type">Natural language</span>
-            <div>
-              <h3>
-                Attention Driven Opinion Term Extraction for Urdu Sentiment
-                Analysis
-              </h3>
-              <p>Urdu language processing · Sentiment analysis</p>
-            </div>
-            <span class="paper-status">Under review</span>
-          </article>
-        </section>
-        <section class="section" id="experience">
-          <div class="section-head">
-            <h2>Where I've worked<span class="gold">.</span></h2>
-            <span class="caption">Software, healthcare, and games.</span>
-          </div>
-          <article class="job">
-            <span class="job-date"
-              ><time datetime="2024-12">Dec 2024</time> – present</span
-            >
-            <div>
-              <h3>Full-Stack Software Engineer</h3>
-              <div class="company">
-                Cognitive Healthcare Intl. / CHI Technologies
-              </div>
-              <p>
-                Building PrevCare, an electronic health record platform. My work
-                spans access control, real-time teleconsultation, multi-clinic
-                operations, and AI report extraction.
-              </p>
-            </div>
-          </article>
-          <article class="job">
-            <span class="job-date">Jun 2024 – Aug 2024</span>
-            <div>
-              <h3>Software Developer Intern</h3>
-              <div class="company">Cognitive Healthcare Intl.</div>
-              <p>
-                Built a chronic care management questionnaire module for a
-                remote patient monitoring application using Angular, NestJS, and
-                Prisma.
-              </p>
-            </div>
-          </article>
-          <article class="job">
-            <span class="job-date">Sep 2023 – Sep 2024</span>
-            <div>
-              <h3>Game Development Lead</h3>
-              <div class="company">Google Developer Student Club, PIEAS</div>
-              <p>
-                Co-delivered a game design bootcamp for 120+ participants from
-                10+ universities.
-              </p>
-            </div>
-          </article>
-          <article class="job">
-            <span class="job-date">Jun 2023 – Aug 2023</span>
-            <div>
-              <h3>Game Programmer Apprentice</h3>
-              <div class="company">Mindstorm Studios / M-Labs</div>
-              <p>
-                Built a 2D tower defense game for Android with a team of three,
-                using Unity and C#.
-              </p>
-            </div>
-          </article>
-        </section>
-        <section class="section" id="interests">
-          <div class="section-head">
-            <h2>Outside of work<span class="gold">.</span></h2>
-            <span class="caption">A little more of me.</span>
-          </div>
-          <div class="offline">
-            <div
-              class="film"
-              role="img"
-              aria-label="Placeholder for a wide still from Huzaifa's videography"
-            >
-              <div class="film-copy">
-                Videography<small>Selected frames coming soon</small>
-              </div>
-              <span class="film-bottom">VIDEOGRAPHY</span>
-            </div>
-            <div class="hobbies">
-              <div class="hobby">
-                <span class="hobby-marker" aria-hidden="true"></span>
-                <div>
-                  <h3>Games, played and built.</h3>
-                  <p>
-                    Gaming has been a constant, from playing too many video
-                    games to building my own.
-                  </p>
-                </div>
-              </div>
-              <div class="hobby">
-                <span class="hobby-marker" aria-hidden="true"></span>
-                <div>
-                  <h3>Videography.</h3>
-                  <p>
-                    I also make videos. I'll share a few favorite frames and
-                    films here.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </main>
-      <footer class="footer" id="contact">
-        <div>
-          <h2>Something in common<span class="gold">?</span></h2>
-          <a
-            href="https://github.com/ghost-huzaifa"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Find me on GitHub ↗</a
-          >
-          <p>Muhammad Huzaifa · Islamabad, Pakistan</p>
-        </div>
-        <div class="footer-right">
-          <p>Software. Research. A few other interests.</p>
-          <p>© 2026 Muhammad Huzaifa</p>
         </div>
       </footer>
     </div>
