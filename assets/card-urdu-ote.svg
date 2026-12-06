@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <rect width="320" height="180" fill="#fafafa"/>
+  <rect x="6" y="6" width="308" height="168" rx="4" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="16" y="25" fill="#666666" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="10" font-weight="600">URDU NLP · OPINION TERM EXTRACTION</text>
+
+  <!-- Tokens -->
+  <rect x="16" y="40" width="288" height="32" rx="4" fill="#f7f7f7" stroke="#cccccc" stroke-width="1"/>
+  <rect x="24" y="47" width="52" height="18" rx="3" fill="#ffffff" stroke="#999999"/>
+  <text x="50" y="59" text-anchor="middle" fill="#666666" font-family="ui-monospace, monospace" font-size="9">O</text>
+  <rect x="82" y="47" width="66" height="18" rx="3" fill="#e6f4e6" stroke="#007a00"/>
+  <text x="115" y="59" text-anchor="middle" fill="#007a00" font-family="ui-monospace, monospace" font-size="9" font-weight="700">B-Opinion</text>
+  <rect x="154" y="47" width="66" height="18" rx="3" fill="#e6f4e6" stroke="#007a00"/>
+  <text x="187" y="59" text-anchor="middle" fill="#007a00" font-family="ui-monospace, monospace" font-size="9" font-weight="700">I-Opinion</text>
+  <rect x="226" y="47" width="68" height="18" rx="3" fill="#ffffff" stroke="#999999"/>
+  <text x="260" y="59" text-anchor="middle" fill="#666666" font-family="ui-monospace, monospace" font-size="9">O (majority)</text>
+
+  <!-- Model + Metrics -->
+  <rect x="16" y="84" width="138" height="58" rx="4" fill="#333333"/>
+  <text x="85" y="103" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="10" font-weight="700">Class-Weighted mBERT</text>
+  <text x="85" y="118" text-anchor="middle" fill="#dddddd" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9">5,000 Urdu sentences</text>
+  <text x="85" y="132" text-anchor="middle" fill="#7be07b" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9">3-class BIO head</text>
+
+  <rect x="164" y="84" width="140" height="58" rx="4" fill="#f2f7f2" stroke="#007a00" stroke-width="1.4"/>
+  <text x="174" y="103" fill="#007a00" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">mBERT (CW): 0.91 F1</text>
+  <text x="174" y="119" fill="#333333" font-family="ui-monospace, monospace" font-size="9.5">Bi-LSTM:    0.79 F1</text>
+  <text x="174" y="135" fill="#666666" font-family="ui-monospace, monospace" font-size="9">Unweighted: 0.75 F1</text>
+
+  <text x="16" y="164" fill="#007a00" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600">First-author manuscript · Under review, ICCII</text>
+</svg>

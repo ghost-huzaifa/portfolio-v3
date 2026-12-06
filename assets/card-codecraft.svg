@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <rect width="320" height="180" fill="#fafafa"/>
+  <rect x="6" y="6" width="308" height="168" rx="4" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="16" y="25" fill="#666666" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="10" font-weight="600">CODECRAFT · HYBRID CODEGEN</text>
+
+  <!-- Spec input -->
+  <rect x="16" y="64" width="66" height="52" rx="4" fill="#f5f5f5" stroke="#333333" stroke-width="1.5"/>
+  <text x="49" y="87" text-anchor="middle" fill="#333333" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">NL Spec</text>
+  <text x="49" y="102" text-anchor="middle" fill="#666666" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9">reqs + rules</text>
+
+  <!-- Arrows -->
+  <path d="M82 82 L106 62 M82 98 L106 118" stroke="#333333" stroke-width="1.4" fill="none"/>
+
+  <!-- Deterministic templates -->
+  <rect x="108" y="38" width="106" height="44" rx="4" fill="#f2f7f2" stroke="#007a00" stroke-width="1.5"/>
+  <text x="161" y="57" text-anchor="middle" fill="#007a00" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Deterministic Core</text>
+  <text x="161" y="72" text-anchor="middle" fill="#333333" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9">templates + invariants</text>
+
+  <!-- 6 LangGraph agents -->
+  <rect x="108" y="96" width="106" height="48" rx="4" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="161" y="114" text-anchor="middle" fill="#333333" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">6 LangGraph Agents</text>
+  <circle cx="127" cy="130" r="4" fill="#333333"/>
+  <circle cx="141" cy="130" r="4" fill="#007a00"/>
+  <circle cx="155" cy="130" r="4" fill="#333333"/>
+  <circle cx="169" cy="130" r="4" fill="#007a00"/>
+  <circle cx="183" cy="130" r="4" fill="#333333"/>
+  <circle cx="197" cy="130" r="4" fill="#007a00"/>
+
+  <!-- Merge arrows -->
+  <path d="M214 60 L234 84 M214 120 L234 96" stroke="#333333" stroke-width="1.4" fill="none"/>
+
+  <!-- Output stack -->
+  <rect x="236" y="48" width="68" height="84" rx="4" fill="#333333"/>
+  <text x="270" y="69" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="10" font-weight="700">OUTPUT</text>
+  <text x="270" y="86" text-anchor="middle" fill="#dddddd" font-family="ui-monospace, monospace" font-size="9">NestJS</text>
+  <text x="270" y="100" text-anchor="middle" fill="#dddddd" font-family="ui-monospace, monospace" font-size="9">Prisma/SQL</text>
+  <text x="270" y="114" text-anchor="middle" fill="#dddddd" font-family="ui-monospace, monospace" font-size="9">Next.js</text>
+  <text x="270" y="127" text-anchor="middle" fill="#7be07b" font-family="ui-monospace, monospace" font-size="8.5">Docker</text>
+
+  <text x="16" y="164" fill="#007a00" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600">Best FYP, PIEAS · Under review, J. Systems &amp; Software</text>
+</svg>

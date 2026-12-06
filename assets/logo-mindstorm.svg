@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#fafafa" stroke="#cfcfcf" stroke-width="2"/>
+  <polygon points="32,11 52,22 52,42 32,53 12,42 12,22" fill="#333333"/>
+  <text x="32" y="37" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.5">MS</text>
+</svg>

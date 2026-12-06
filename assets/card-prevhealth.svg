@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <rect width="320" height="180" fill="#fafafa"/>
+  <rect x="6" y="6" width="308" height="168" rx="4" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="16" y="25" fill="#666666" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="10" font-weight="600">PREVHEALTH · EHR &amp; AGENTIC PIPELINE</text>
+
+  <!-- Left box: Multi-tenant EHR -->
+  <rect x="16" y="38" width="134" height="104" rx="4" fill="#f7f7f7" stroke="#333333" stroke-width="1.4"/>
+  <text x="83" y="55" text-anchor="middle" fill="#333333" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Multi-Tenant EHR</text>
+  <text x="26" y="74" fill="#333333" font-family="ui-monospace, monospace" font-size="9">• 110+ modules</text>
+  <text x="26" y="89" fill="#333333" font-family="ui-monospace, monospace" font-size="9">• ~140 DB models</text>
+  <text x="26" y="104" fill="#333333" font-family="ui-monospace, monospace" font-size="9">• FHIR / SNOMED</text>
+  <text x="26" y="119" fill="#333333" font-family="ui-monospace, monospace" font-size="9">• Audit &amp; RBAC</text>
+  <text x="26" y="134" fill="#007a00" font-family="ui-monospace, monospace" font-size="9">• SOAP LLM Eval</text>
+
+  <!-- Right box: 21-agent delivery -->
+  <rect x="164" y="38" width="140" height="104" rx="4" fill="#f2f7f2" stroke="#007a00" stroke-width="1.4"/>
+  <text x="234" y="55" text-anchor="middle" fill="#007a00" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Agent Delivery Layer</text>
+  <rect x="174" y="65" width="120" height="20" rx="3" fill="#ffffff" stroke="#007a00" stroke-width="1"/>
+  <text x="234" y="79" text-anchor="middle" fill="#333333" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9" font-weight="600">9 Routes · 21 Agents</text>
+  <rect x="174" y="91" width="120" height="20" rx="3" fill="#ffffff" stroke="#007a00" stroke-width="1"/>
+  <text x="234" y="105" text-anchor="middle" fill="#333333" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9" font-weight="600">57 Skills · 22 Clinical</text>
+  <rect x="174" y="117" width="120" height="18" rx="3" fill="#333333"/>
+  <text x="234" y="129" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600">Approval &amp; SQL Gates</text>
+
+  <text x="16" y="164" fill="#333333" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600">433 PRs to main · 23/25 ADRs · Token Cost Attribution</text>
+</svg>

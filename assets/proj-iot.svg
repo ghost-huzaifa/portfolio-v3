@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" width="120" height="80">
+  <rect width="120" height="80" fill="#fafafa"/>
+  <rect x="8" y="10" width="40" height="60" rx="3" fill="#333333"/>
+  <text x="28" y="34" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="9" font-weight="700">ESP32</text>
+  <text x="28" y="48" text-anchor="middle" fill="#dddddd" font-family="ui-monospace, monospace" font-size="7.5">CO₂ · CO</text>
+  <text x="28" y="59" text-anchor="middle" fill="#dddddd" font-family="ui-monospace, monospace" font-size="7.5">T · RH</text>
+  <line x1="48" y1="40" x2="58" y2="40" stroke="#007a00" stroke-width="1.5"/>
+  <rect x="58" y="10" width="54" height="60" rx="3" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+  <polyline points="63,54 73,46 82,49 92,30 101,34 108,22" fill="none" stroke="#007a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="108" cy="22" r="2.5" fill="#b00020"/>
+  <text x="85" y="64" text-anchor="middle" fill="#666666" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="7.5" font-weight="600">ThingSpeak</text>
+</svg>
