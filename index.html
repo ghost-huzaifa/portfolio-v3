@@ -1,699 +1,691 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Muhammad Huzaifa</title>
-    <meta
-      name="description"
-      content="Muhammad Huzaifa — AI-first full-stack and software engineer with research experience in multi-agent systems, clinical AI evaluation, semantic retrieval, and Urdu NLP."
-    />
-    <meta property="og:title" content="Muhammad Huzaifa" />
-    <meta
-      property="og:description"
-      content="AI-first full-stack and software engineer building multi-agent software pipelines, clinical AI systems, and low-resource NLP."
-    />
-    <meta property="og:type" content="profile" />
-    <meta property="og:image" content="assets/portrait-graduation.jpg" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="email.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <header id="dhead" class="container">
-      <div class="row">
-        <div id="dpic">
-          <img
-            src="assets/portrait-graduation.jpg"
-            class="ppic"
-            alt="Muhammad Huzaifa"
-            width="240"
-            height="240"
-            fetchpriority="high"
-          />
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Huzaifa</title>
+  <meta name="description"
+    content="Muhammad Huzaifa is an AI-first software engineer. He works on multi-agent systems, clinical AI evaluation, semantic retrieval, and Low-Resource NLP." />
+  <meta property="og:title" content="Muhammad Huzaifa" />
+  <meta property="og:description"
+    content="Software engineer working on multi-agent pipelines, clinical AI systems, and low-resource NLP." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:image" content="assets/portrait-suit.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    /* Theme: saved choice, else OS preference. Inline so the page never flashes the wrong theme. */
+    (function () {
+      var root = document.documentElement, theme;
+      try { theme = localStorage.getItem("theme"); } catch (e) { }
+      if (theme !== "dark" && theme !== "light") {
+        theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      root.dataset.theme = theme;
+      function sync() {
+        var btn = document.getElementById("theme-toggle");
+        if (btn) btn.setAttribute("aria-pressed", String(root.dataset.theme === "dark"));
+      }
+      document.addEventListener("DOMContentLoaded", sync);
+      document.addEventListener("click", function (e) {
+        if (!e.target.closest("#theme-toggle")) return;
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem("theme", root.dataset.theme); } catch (err) { }
+        sync();
+      });
+    })();
+  </script>
+  <script src="email.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Dark mode"
+    title="Toggle dark mode">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" />
+      <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+    </svg>
+  </button>
+
+  <header id="dhead" class="container">
+    <div class="row">
+      <div id="dpic">
+        <img src="assets/portrait-suit.jpg" class="ppic" alt="Muhammad Huzaifa" width="240" height="240"
+          fetchpriority="high" />
+      </div>
+      <div id="ddesc">
+        <h1>Muhammad Huzaifa</h1>
+        <p class="tagline">
+          I like to build software in facinating ways.
+        </p>
+        <div id="dico">
+          <a class="icon-link" href="https://github.com/ghost-huzaifa" aria-label="GitHub profile">
+            <img src="assets/icon-github.svg" class="iico" alt="" width="40" height="40" />
+          </a>
+          <a class="icon-link" href="https://www.linkedin.com/in/muhammad-huzaifa-cs/" aria-label="LinkedIn profile">
+            <img src="assets/icon-linkedin.svg" class="iico" alt="" width="40" height="40" />
+          </a>
+          <button type="button" id="iemail" class="icon-btn" aria-expanded="false" aria-controls="demail"
+            aria-label="Reveal email address">
+            <img src="assets/icon-email.svg" class="iico" alt="" width="40" height="40" />
+          </button>
         </div>
-        <div id="ddesc">
-          <h1>Muhammad Huzaifa</h1>
-          <p class="tagline">
-            AI-first software engineer &amp; CS graduate building multi-agent
-            systems, clinical AI tooling, and Urdu NLP
+        <div id="demail" aria-live="polite" aria-hidden="true"></div>
+        <noscript>
+          <p class="demail-fallback">
+            muhammadhuzaifa2955 [at] gmail [dot] com
           </p>
-          <div id="dico">
-            <a
-              class="icon-link"
-              href="https://github.com/ghost-huzaifa"
-              aria-label="GitHub profile"
-            >
-              <img
-                src="assets/icon-github.svg"
-                class="iico"
-                alt=""
-                width="40"
-                height="40"
-              />
-            </a>
-            <a
-              class="icon-link"
-              href="https://www.linkedin.com/in/muhammad-huzaifa-cs/"
-              aria-label="LinkedIn profile"
-            >
-              <img
-                src="assets/icon-linkedin.svg"
-                class="iico"
-                alt=""
-                width="40"
-                height="40"
-              />
-            </a>
-            <button
-              type="button"
-              id="iemail"
-              class="icon-btn"
-              aria-expanded="false"
-              aria-controls="demail"
-              aria-label="Reveal email address"
-            >
-              <img
-                src="assets/icon-email.svg"
-                class="iico"
-                alt=""
-                width="40"
-                height="40"
-              />
-            </button>
+        </noscript>
+      </div>
+    </div>
+  </header>
+
+  <hr />
+
+  <main id="main-content" tabindex="-1">
+    <section id="history" class="container timelines" aria-label="Work and research experience">
+      <div class="timeline-col" aria-labelledby="work-timeline">
+        <h2 id="work-timeline" class="timeline-title">work experience</h2>
+
+        <div class="entry">
+          <div class="ico">
+            <div class="entry-dot" aria-hidden="true"></div>
+            <img src="assets/logo-chi.png" class="logo-round" alt="Cognitive Healthcare International Technologies"
+              width="42" height="42" />
           </div>
-          <div id="demail" aria-live="polite" aria-hidden="true"></div>
-          <noscript>
-            <p class="demail-fallback">
-              muhammadhuzaifa2955 [at] gmail [dot] com
+          <div class="timespan">Jun 2026 to present</div>
+          <div class="desc">
+            <p class="role">
+              <b>Cognitive Healthcare International Technologies</b><br />
+              <i>Software Engineer (AI-focused)</i>
             </p>
-          </noscript>
+            <p>
+              I am the founding engineer and founding full-stack developer of
+              <b>PrevHealth</b> (formerly PrevCare).
+            </p>
+            <p>
+              I built our internal agentic delivery pipeline on Claude Code and
+              mirrored its skills across Cursor and OpenCode. It runs 21
+              specialist agents, 57 reusable skills (22 for healthcare), and 9
+              request routes across 24 documented modules. Approval gates,
+              destructive-SQL blocks, and regression tests check every change
+              (12 completed delivery runs and ~130 pipeline commits).
+            </p>
+            <p class="last-p">
+              I also build tools to evaluate clinical AI and track model costs.
+              These include an adversarial LLM adjudication framework, a live
+              evaluation CLI, and SOAP-note diagnosis rules. I also added
+              effective-dated model pricing, streamed-token and Gemini
+              reasoning-token counts, and AWS Transcribe Medical cost tracking
+              per clinical record.
+            </p>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="ico">
+            <div class="entry-dot" aria-hidden="true"></div>
+            <img src="assets/logo-chi.png" class="logo-round" alt="Cognitive Healthcare International Technologies"
+              width="42" height="42" />
+          </div>
+          <div class="timespan">Aug 2024 to Jun 2026</div>
+          <div class="desc">
+            <p class="role">
+              <b>Cognitive Healthcare International Technologies</b><br />
+              <i>Junior Software Engineer</i>
+            </p>
+            <p>
+              I built features across the multi-tenant
+              <b>PrevCare / PrevHealth</b> EHR and clinic platform (110+ backend
+              modules and ~140 database models in NestJS, Angular 19,
+              TypeScript, Prisma/MySQL, Redis/BullMQ, Socket.IO, Docker, and
+              AWS).
+            </p>
+            <p class="last-p">
+              I built order-to-result and specimen workflows (SNOMED CT, LOINC,
+              UCUM, ICD-10, FHIR-aligned Observations), EZClaim billing,
+              insurance eligibility rules, permission-based access control,
+              staff MFA, and transaction-aware audit logs through
+              AsyncLocalStorage and BullMQ. I also built clinic timezones, shared
+              calendars, patient portals, Prometheus/Loki/Grafana alerts, and a
+              Gemini clinical documentation interface updated from doctor
+              feedback relayed through my project manager. From Apr 2025 to Oct
+              2026, I made approximately 480+ PRs that were merged into production.
+            </p>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="ico">
+            <div class="entry-dot" aria-hidden="true"></div>
+            <img src="assets/logo-chi.png" class="logo-round" alt="Cognitive Healthcare International Technologies"
+              width="42" height="42" />
+          </div>
+          <div class="timespan">Jun to Aug 2024</div>
+          <div class="desc">
+            <p class="role">
+              <b>Cognitive Healthcare International Technologies</b><br />
+              <i>Full-Stack Development Intern</i>
+            </p>
+            <p class="last-p">
+              I built frontend forms and backend APIs for the Chronic Care
+              Management (CCM) remote patient questionnaire module and helped
+              with tests, docs, and test deploys.
+            </p>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="ico">
+            <div class="entry-dot" aria-hidden="true"></div>
+            <img src="assets/logo-mindstorm.png" alt="Mindstorm Studios" width="42" height="42" />
+          </div>
+          <div class="timespan">Jun to Aug 2023</div>
+          <div class="desc">
+            <p class="role">
+              <b>Mindstorm Studios, Lahore</b><br />
+              <i>Game Programming Apprentice</i>
+            </p>
+            <p class="last-p">
+              As a programmer on a cross-functional game-jam team, I designed
+              and built <b>Jungle Defense</b>, a 2D hyper-casual tower-defence
+              Android game in Unity and C#.
+            </p>
+          </div>
         </div>
       </div>
-    </header>
 
-    <hr />
-
-    <main id="main-content" tabindex="-1">
-      <section id="history" class="container" aria-label="Experience and education timeline">
-        <div class="entry">
-          <div class="timespan">2026 -</div>
-          <div class="ico">
-            <div class="entry-dot" aria-hidden="true"></div>
-            <img
-              src="assets/logo-prevhealth.svg"
-              alt="PrevHealth"
-              width="64"
-              height="64"
-            />
-          </div>
-          <div class="desc">
-            <p>
-              I am a Software Engineer (AI-focused) at
-              <b>Cognitive Healthcare International Technologies</b> (Jun 2026
-              &ndash; present) and the founding engineer and founding full-stack
-              developer of <b>PrevHealth</b> (formerly PrevCare). I designed
-              and built our internal agentic software delivery pipeline on
-              Claude Code (skills mirrored across Cursor and OpenCode),
-              orchestrating 21 specialist agents, 57 reusable skills (22
-              healthcare-domain), and 9 request routes across 24 documented
-              modules, guarded by approval gates, destructive-SQL blocking, and
-              regression checks (12 completed delivery runs and ~130 pipeline
-              commits).
-            </p>
-            <p class="last-p">
-              Alongside the pipeline, I build clinical AI evaluation and cost
-              observability tooling: an adversarial LLM adjudication framework
-              with a live-evaluation CLI, SOAP-note diagnosis-classification
-              rules, effective-dated model pricing, streamed and Gemini
-              reasoning-token accounting, and AWS Transcribe Medical cost
-              attribution per clinical record.
-            </p>
-          </div>
-        </div>
+      <div class="timeline-col" aria-labelledby="research-timeline">
+        <h2 id="research-timeline" class="timeline-title">research experience</h2>
 
         <div class="entry">
-          <div class="timespan">2024 - 2026</div>
           <div class="ico">
             <div class="entry-dot" aria-hidden="true"></div>
-            <img
-              src="assets/logo-chi.svg"
-              alt="Cognitive Healthcare International Technologies"
-              width="64"
-              height="64"
-            />
+            <img src="assets/logo-pieas.svg" alt="PIEAS" width="42" height="42" />
           </div>
+          <div class="timespan">Sep 2025 to Jul 2026</div>
           <div class="desc">
             <p>
-              I joined <b>Cognitive Healthcare International Technologies</b> as
-              a Full-Stack Development Intern (Jun &ndash; Aug 2024) working
-              specifically on the Chronic Care Management (CCM)
-              remote-patient-monitoring questionnaire module, before continuing
-              as a Junior Software Engineer (Aug 2024 &ndash; Jun 2026) on the
-              multi-tenant <b>PrevCare / PrevHealth</b> electronic health record
-              (EHR) and clinic-management platform (110+ backend modules, ~140
-              database models in NestJS, Angular 19, TypeScript, Prisma/MySQL,
-              Redis/BullMQ, Socket.IO, Docker, and AWS).
-            </p>
-            <p class="last-p">
-              Across the junior role I worked on clinical order-to-result and
-              specimen workflows (SNOMED CT, LOINC, UCUM, ICD-10, FHIR-aligned
-              Observations), EZClaim billing and insurance eligibility rules,
-              transaction-aware audit logging via AsyncLocalStorage and BullMQ,
-              permission-based access control and staff MFA, multi-tenant clinic
-              timezones, shared scheduling and patient portals, Gemini-assisted
-              structured clinical documentation (iterating on clinician feedback
-              relayed through the project manager), and Prometheus/Loki/Grafana
-              observability (~3,500 non-merge commits, 481 completed PRs with
-              433 into <code>main</code>, and 23 of 25 ADRs authored across Apr
-              2025 &ndash; Oct 2026).
-            </p>
-          </div>
-        </div>
-
-        <div class="entry">
-          <div class="timespan">2022 - 2026</div>
-          <div class="ico">
-            <div class="entry-dot" aria-hidden="true"></div>
-            <img
-              src="assets/logo-pieas.svg"
-              alt="PIEAS"
-              width="64"
-              height="64"
-            />
-          </div>
-          <div class="desc">
-            <p>
-              BS in Computer and Information Sciences at the
-              <b>Pakistan Institute of Engineering and Applied Sciences (PIEAS)</b>,
-              Islamabad (Sep 2022 &ndash; Jul 2026), graduating with a
-              <b>3.94 / 4.00 CGPA</b> across 136 credits, the departmental
-              <b>Gold Medal</b>, and a Certificate of Merit. My final-year
-              thesis, <b>CodeCraft</b> (supervised by
+              <b>CodeCraft (BS Thesis &amp; Industrial Research)</b>, PIEAS.
               <a href="http://faculty.pieas.edu.pk/asifullah/">Dr. Asifullah Khan</a>
-              in collaboration with Cognitive Healthcare International), won Best
-              Final-Year Project and is under review at the
+              supervised this industrial project with Cognitive Healthcare
+              International, and it won Best Final-Year Project at PIEAS.
+            </p>
+            <p class="last-p">
+              I built a hybrid web generator that pairs deterministic templates
+              with six specialised LLM agents in LangGraph (NestJS, Prisma,
+              MySQL, Next.js, Docker, Gemini, AWS). The
+              <a href="https://doi.org/10.20944/preprints202608.1294.v1">August 2026 preprint</a>
+              is out, and the manuscript is under review at the
               <i>Journal of Systems and Software</i>.
             </p>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="ico">
+            <div class="entry-dot" aria-hidden="true"></div>
+            <img src="assets/logo-pieas.svg" alt="PIEAS" width="42" height="42" />
+          </div>
+          <div class="timespan">Mar 2025 to 2026</div>
+          <div class="desc">
+            <p>
+              <b>Urdu Opinion Term Extraction</b>, PIEAS. With
+              <b>Dr. Ijaz Hussain</b>, I framed explicit Urdu opinion extraction
+              as 3-class BIO token classification on 5,000 annotated Urdu
+              sentences (product reviews, movie reviews, and social or political
+              commentary).
+            </p>
             <p class="last-p">
-              I also researched explicit Urdu opinion-term extraction with
-              <b>Dr. Ijaz Hussain</b> (manuscript under review at ICCII),
-              co-authored a TechRxiv foundation-model survey with Dr. Asifullah
-              Khan, and built <b>ARISE</b> for neural academic paper search. On
-              campus, I founded and presided over the PIEAS E-Gaming Club, led
-              game development at GDSC PIEAS, and co-headed videography for
-              TEDxPIEAS 2024.
+              We fine-tuned <code>bert-base-multilingual-uncased</code> with
+              class-weighted cross-entropy. In a single run, it got 0.91
+              token-level macro-F1 (95.9% token accuracy) vs. 0.79 for an
+              internal Bi-LSTM baseline and 0.75 for unweighted mBERT. The
+              manuscript is under review at ICCII. I also annotated datasets for
+              two other NLP projects with Dr. Ijaz Hussain.
             </p>
           </div>
         </div>
 
         <div class="entry">
-          <div class="timespan">2023</div>
           <div class="ico">
             <div class="entry-dot" aria-hidden="true"></div>
-            <img
-              src="assets/logo-mindstorm.svg"
-              alt="Mindstorm Studios"
-              width="64"
-              height="64"
-            />
+            <img src="assets/logo-arise.svg" alt="ARISE" width="42" height="42" />
           </div>
+          <div class="timespan">Nov 2024 to Oct 2026</div>
           <div class="desc">
             <p class="last-p">
-              Game Programming Apprentice at <b>Mindstorm Studios</b>, Lahore
-              (Jun &ndash; Aug 2023). Served as lead programmer on a
-              cross-functional game-jam team to design and ship
-              <b>Jungle Defense</b>, a 2D hyper-casual tower-defence Android
-              game in Unity and C#.
+              <b>ARISE (Neural Academic Search)</b>, independent project (<a
+                href="https://github.com/ghost-huzaifa/ARISE">GitHub</a>). I
+              built a two-stage paper search engine (Nov 2024 to Jan 2025) and
+              benchmarked an upgraded version in Oct 2026. It pairs KeyBERT
+              retrieval across arXiv and OpenAlex with local cross-encoder
+              re-ranking (<code>ms-marco-MiniLM-L-6-v2</code> on Apple Silicon
+              MPS, under 120 ms). On a 30-query, 900-paper benchmark across six
+              CS and biomedical domains, ARISE scored 0.970 vs. 0.917 Strict
+              Precision@10 against live Google Scholar. It also reached 1.000
+              vs. 0.940 top-10 coverage and 0.995 vs. 0.991 NDCG@10.
             </p>
           </div>
         </div>
-      </section>
 
-      <section id="bio" class="container">
-        <h2 class="ctitle">bio</h2>
-        <p>
-          Muhammad Huzaifa is an AI-first software engineer and computer science
-          graduate from PIEAS (3.94/4.00 CGPA, Gold Medal). Raised in Vehari in
-          southern Punjab, he entered PIEAS alongside his elder brother without
-          formal career counselling and went on to serve as the founding
-          engineer and founding full-stack developer of PrevHealth, a
-          multi-tenant EHR and clinical platform. His work sits at the boundary
-          between dependable software engineering and applied AI: combining
-          deterministic structure with multi-agent LLM orchestration, making
-          clinical AI systems inspectable and cost-accountable, and building
-          annotated NLP tools for underrepresented languages such as Urdu.
-        </p>
-      </section>
-
-      <section id="featured-work" class="band">
-        <div class="container">
-          <h2 class="ctitle">featured work</h2>
-          <div class="row cards-grid">
-            <article class="card">
-              <a
-                class="card-link"
-                href="https://doi.org/10.20944/preprints202608.1294.v1"
-              >
-                <div class="ccimg">
-                  <img
-                    src="assets/card-codecraft.svg"
-                    alt=""
-                    width="320"
-                    height="180"
-                    loading="lazy"
-                  />
-                </div>
-                <div class="cdesc">
-                  CodeCraft: hybrid template + 6-agent web codegen (preprint)
-                </div>
-              </a>
-            </article>
-
-            <article class="card">
-              <a class="card-link" href="#proj-prevhealth">
-                <div class="ccimg">
-                  <img
-                    src="assets/card-prevhealth.svg"
-                    alt=""
-                    width="320"
-                    height="180"
-                    loading="lazy"
-                  />
-                </div>
-                <div class="cdesc">
-                  PrevHealth: multi-tenant EHR, clinical AI eval &amp; 21-agent
-                  pipeline (details)
-                </div>
-              </a>
-            </article>
-
-            <article class="card">
-              <a
-                class="card-link"
-                href="https://github.com/ghost-huzaifa/ARISE"
-              >
-                <div class="ccimg">
-                  <img
-                    src="assets/card-arise.svg"
-                    alt=""
-                    width="320"
-                    height="180"
-                    loading="lazy"
-                  />
-                </div>
-                <div class="cdesc">
-                  ARISE: federated scholarly search &amp; neural re-rank (GitHub)
-                </div>
-              </a>
-            </article>
-
-            <article class="card">
-              <a class="card-link" href="#proj-urdu-ote">
-                <div class="ccimg">
-                  <img
-                    src="assets/card-urdu-ote.svg"
-                    alt=""
-                    width="320"
-                    height="180"
-                    loading="lazy"
-                  />
-                </div>
-                <div class="cdesc">
-                  Urdu Opinion Extraction: class-weighted mBERT BIO tagging
-                  (summary)
-                </div>
-              </a>
-            </article>
+        <div class="entry">
+          <div class="ico">
+            <div class="entry-dot" aria-hidden="true"></div>
+            <img src="assets/logo-pieas.svg" alt="PIEAS" width="42" height="42" />
           </div>
-        </div>
-      </section>
-
-      <section id="focus" class="container">
-        <h2 class="ctitle">research interests &amp; stack</h2>
-        <p>
-          My technical and research interests focus on four connected areas:
-          <b>agentic software engineering</b> (combining deterministic
-          invariants, approval gates, and multi-agent pipelines),
-          <b>dependable clinical AI &amp; digital health</b> (evaluation,
-          auditability, cost accounting, and EHR engineering),
-          <b>low-resource NLP</b> (sequence labelling and dataset curation for
-          Urdu), and <b>computational science &amp; scalable systems</b>.
-        </p>
-
-        <ul class="tul">
-          <li class="til tilb"><a href="#projects">projects</a></li>
-          <li class="til tilb"><a href="#publications">publications</a></li>
-          <li class="til tilb"><a href="#awards">awards</a></li>
-          <li class="til tilb">
-            <a href="https://github.com/ghost-huzaifa">GitHub</a>
-          </li>
-          <li class="til">
-            <a href="https://www.linkedin.com/in/muhammad-huzaifa-cs/">LinkedIn</a>
-          </li>
-        </ul>
-
-        <dl class="stack-list">
-          <dt>Languages</dt>
-          <dd>Python, TypeScript, JavaScript, SQL, C++, C#</dd>
-
-          <dt>Backend &amp; Web</dt>
-          <dd>
-            NestJS, Node.js, FastAPI, Angular 19, Next.js, React, Prisma,
-            Socket.IO, REST APIs, JWT, n8n
-          </dd>
-
-          <dt>Data &amp; Infra</dt>
-          <dd>
-            MySQL, PostgreSQL, Redis, BullMQ, Docker, Docker Compose, AWS,
-            Nginx, Azure DevOps, Prometheus, Loki, Grafana, Playwright
-          </dd>
-
-          <dt>AI &amp; NLP</dt>
-          <dd>
-            LangGraph, Gemini API, OpenAI, Claude Code agent pipelines, BERT /
-            multilingual BERT, Sentence Transformers, BIO tagging, semantic
-            retrieval, adversarial LLM evaluation
-          </dd>
-
-          <dt>Clinical Interop</dt>
-          <dd>
-            FHIR (Observation, DiagnosticReport, Patient), SNOMED CT, LOINC,
-            UCUM, ICD-10, EZClaim workflows, transaction-aware audit logging,
-            RBAC &amp; MFA
-          </dd>
-
-          <dt>Embedded &amp; Other</dt>
-          <dd>
-            ESP32, Arduino, MQTT / HTTP, ThingSpeak telemetry, Unity &amp;
-            Android (C#), WordPress, video production
-          </dd>
-        </dl>
-      </section>
-
-      <section id="awards" class="band">
-        <div class="container">
-          <h2 class="ctitle">awards &amp; distinctions</h2>
-          <ul class="nodot">
-            <li>
-              <span class="award-date">2026</span>
-              <b>Gold Medal</b>, Department of Computer and Information
-              Sciences, PIEAS
-            </li>
-            <li>
-              <span class="award-date">2026</span>
-              <b>Certificate of Merit</b>, PIEAS (CGPA above 3.75 with zero
-              repeated or failed courses)
-            </li>
-            <li>
-              <span class="award-date">2026</span>
-              <b>Best Final-Year Project</b> for <i>CodeCraft</i>, PIEAS Career
-              Fair and Open House
-            </li>
-            <li>
-              <span class="award-date">2026</span>
-              <b>First Position</b>, Speed Programming Competition, IEEE ISYWSC
-              2026
-            </li>
-            <li>
-              <span class="award-date">2024</span>
-              <b>Best Volunteer</b>, TEDxPIEAS (Co-Head of Videography &amp;
-              media-team leadership)
-            </li>
-            <li>
-              <span class="award-date">Merit</span>
-              <b>Prime Minister&rsquo;s Youth Programme Laptop</b>, awarded for
-              academic performance
-            </li>
-            <li>
-              <span class="award-date">2023</span>
-              <b>First Position</b>, Interdepartmental Valorant Competition,
-              PIEAS Sports Week (Fall 2023)
-            </li>
-            <li>
-              <span class="award-date">2022</span>
-              <b>First Position</b>, WordPress Design Competition, IEEE PIEAS
-              (Nov 2022)
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="projects" class="container">
-        <h2 class="ctitle">projects</h2>
-
-        <article class="project" id="proj-codecraft">
-          <div class="pico">
-            <img
-              src="assets/card-codecraft.svg"
-              alt="CodeCraft hybrid code generation schematic"
-              width="142"
-              height="80"
-              loading="lazy"
-            />
-          </div>
-          <div class="pdesc">
-            <a href="https://doi.org/10.20944/preprints202608.1294.v1"
-              >CodeCraft</a
-            >
-            is my BS thesis and Best Final-Year Project at PIEAS, developed as
-            an industrial project with Cognitive Healthcare International. It
-            combines deterministic, template-driven scaffolding with six
-            specialised LLM agents orchestrated through LangGraph across
-            requirements analysis, schema design, NestJS backend generation,
-            Next.js frontend generation, and Docker containerisation (August
-            2026 preprint; manuscript under review at the
-            <i>Journal of Systems and Software</i>).
-          </div>
-          <div class="pend"></div>
-        </article>
-
-        <article class="project" id="proj-prevhealth">
-          <div class="pico">
-            <img
-              src="assets/card-prevhealth.svg"
-              alt="PrevHealth EHR and agentic pipeline schematic"
-              width="142"
-              height="80"
-              loading="lazy"
-            />
-          </div>
-          <div class="pdesc">
-            <b>PrevHealth</b> (formerly PrevCare) is the multi-tenant clinic
-            management and EHR platform I helped build from its early
-            foundations (110+ backend modules, ~140 database models). Key work
-            spans order-to-result and specimen pipelines (SNOMED CT, LOINC,
-            UCUM, ICD-10, FHIR-aligned Observations), EZClaim billing and
-            eligibility, transaction-aware audit trails and permission-based
-            access control, shared calendar scheduling and patient portals,
-            adversarial LLM evaluation for clinical notes, token/cost accounting,
-            and our 21-agent internal software delivery pipeline.
-          </div>
-          <div class="pend"></div>
-        </article>
-
-        <article class="project" id="proj-arise">
-          <div class="pico">
-            <img
-              src="assets/card-arise.svg"
-              alt="ARISE federated search and cross-encoder pipeline"
-              width="142"
-              height="80"
-              loading="lazy"
-            />
-          </div>
-          <div class="pdesc">
-            <a href="https://github.com/ghost-huzaifa/ARISE">ARISE</a> is an
-            independent academic paper discovery engine (Python, PyTorch,
-            FastAPI, Next.js 14) built for long-tail natural-language queries.
-            It uses KeyBERT candidate extraction across arXiv and OpenAlex
-            (250M+ works) followed by local cross-encoder re-ranking (<code
-              >ms-marco-MiniLM-L-6-v2</code
-            >
-            on Apple Silicon MPS, &lt;120 ms per query). In a self-conducted
-            30-query benchmark across six CS and biomedical domains (900
-            evaluated papers), ARISE scored 0.970 Strict Precision@10 vs. 0.917
-            for Google Scholar, 1.000 vs. 0.940 top-10 slot coverage, and 0.995
-            vs. 0.991 NDCG@10.
-          </div>
-          <div class="pend"></div>
-        </article>
-
-        <article class="project" id="proj-urdu-ote">
-          <div class="pico">
-            <img
-              src="assets/card-urdu-ote.svg"
-              alt="Urdu opinion term extraction BIO tagging diagram"
-              width="142"
-              height="80"
-              loading="lazy"
-            />
-          </div>
-          <div class="pdesc">
-            <b>Urdu Opinion Term Extraction</b> investigates explicit opinion
-            extraction in Urdu as 3-class BIO token classification across 5,000
-            annotated Urdu sentences from product reviews, movie reviews, and
-            social/political commentary. Using
-            <code>bert-base-multilingual-uncased</code> with fixed class-weighted
-            cross-entropy to counter the majority Outside (O) class, our single
-            test run reached 95.9% token accuracy and 0.91 token-level macro-F1
-            (vs. 0.79 for an internal Bi-LSTM baseline and 0.75 for unweighted
-            mBERT). Manuscript under review at ICCII.
-          </div>
-          <div class="pend"></div>
-        </article>
-
-        <article class="project" id="proj-iot">
-          <div class="pico">
-            <img
-              src="assets/proj-iot.svg"
-              alt="IoT environmental monitoring sensor node and ThingSpeak chart"
-              width="120"
-              height="80"
-              loading="lazy"
-            />
-          </div>
-          <div class="pdesc">
-            <b>IoT Environmental Monitoring &amp; Alert System</b> was my final
-            project for STCIS (Practical Internet of Things) at PIEAS. Built
-            around ESP32/Arduino microcontrollers and gas/climate sensors, it
-            monitored CO<sub>2</sub>, CO, ambient humidity, and temperature,
-            streamed telemetry to a ThingSpeak dashboard, and triggered
-            threshold-based dashboard alerts.
-          </div>
-          <div class="pend"></div>
-        </article>
-
-        <article class="project" id="proj-jungle-defense">
-          <div class="pico">
-            <img
-              src="assets/proj-jungle-defense.svg"
-              alt="Jungle Defense 2D tower defence lane and turret schematic"
-              width="120"
-              height="80"
-              loading="lazy"
-            />
-          </div>
-          <div class="pdesc">
-            <b>Jungle Defense</b> is a 2D hyper-casual tower-defence Android
-            game built in Unity and C# during my summer 2023 apprenticeship at
-            Mindstorm Studios in Lahore, where I served as lead programmer on a
-            cross-functional game-jam team under tight delivery milestones.
-          </div>
-          <div class="pend"></div>
-        </article>
-      </section>
-
-      <section id="publications" class="container">
-        <h2 class="ctitle">publications &amp; preprints</h2>
-
-        <div class="pub">
-          <div class="pub-title">
-            <a href="https://doi.org/10.20944/preprints202608.1294.v1"
-              >Hybrid Multi-Agent Framework for Enterprise Web Application
-              Generation</a
-            >
-          </div>
-          <div class="pub-venue">
-            Submitted to Journal of Systems and Software (Preprint, Aug 2026)
-          </div>
-          <div class="pub-authors">
-            <b>Muhammad Huzaifa</b>, Abdul Rehman, Mubashar Iqbal, Asifullah
-            Khan
+          <div class="timespan">Nov 2024 to Jan 2026</div>
+          <div class="desc">
+            <p class="last-p">
+              <b>Foundation Models Survey</b>, PIEAS. I co-authored a
+              <a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.176834456.68708065/v1">TechRxiv
+                preprint</a> with Dr. Asifullah Khan and co-authors. The survey
+              reviews Transformers, sparse attention, mixture-of-experts,
+              DeepSeek, DeepSeek-R1, scaling, robustness, bias, efficient
+              training, multimodality, and responsible deployment.
+            </p>
           </div>
         </div>
 
-        <div class="pub">
-          <div class="pub-title">
-            Opinion Term Extraction in Urdu Using Class-Weighted Multilingual
-            BERT
+        <div class="entry">
+          <div class="ico">
+            <div class="entry-dot" aria-hidden="true"></div>
+            <img src="assets/logo-pieas.svg" alt="PIEAS" width="42" height="42" />
           </div>
-          <div class="pub-venue">
-            Submitted to International Conference on Computing, Intelligence and
-            Innovation (ICCII)
-          </div>
-          <div class="pub-authors">
-            <b>Muhammad Huzaifa</b>, Abdul Rehman, Ijaz Hussain
-          </div>
-        </div>
-
-        <div class="pub">
-          <div class="pub-title">
-            <a
-              href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.176834456.68708065/v1"
-              >A Survey of the Recent Foundation Models Based on Their
-              Architectural and Learning Strategies</a
-            >
-          </div>
-          <div class="pub-venue">TechRxiv Preprint, Jan 2026</div>
-          <div class="pub-authors">
-            Asifullah Khan, Adnan Ijaz, Muhammad Hammad Tahir, Abdul Rehman,
-            Aqsa Asif, Shahzaib Khan, <b>Muhammad Huzaifa</b>, et al.
+          <div class="timespan">Sep 2022 to Jul 2026</div>
+          <div class="desc">
+            <p class="last-p">
+              <b>BS in Computer and Information Sciences</b>, Pakistan Institute
+              of Engineering and Applied Sciences (PIEAS), Islamabad. I
+              graduated with a <b>3.94 / 4.00 CGPA</b> across 136 credits, the
+              departmental <b>Gold Medal</b>, and a Certificate of Merit.
+            </p>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="misc" class="container">
-        <h2 class="ctitle">misc unsorted</h2>
-        <ul class="misc-list">
-          <li>
-            <b>Roots &amp; pathway:</b> Raised in Vehari, southern Punjab, where
-            formal academic or scholarship counselling was scarce. My elder
-            brother and I studied together from school onward, independently
-            prepared for university entrance exams, entered PIEAS in Computer
-            Science and Chemical Engineering respectively, shared a hostel room,
-            and graduated together in 2026.
-          </li>
-          <li>
-            <b>PIEAS E-Gaming Club:</b> Founded the club and served as President
-            (Jan 2024 &ndash; Sep 2025) for a community of roughly 50 members,
-            organising <i>Ultimate Showdown</i> (50+ participants) and the
-            <i>Ramadan Valorant Cup</i> (after winning the Fall 2023
-            interdepartmental Valorant tournament).
-          </li>
-          <li>
-            <b>Campus media &amp; tech communities:</b> Game Development Lead
-            (2023&ndash;2024) and Media Team Member (2022&ndash;2023) at GDSC
-            PIEAS (helping coordinate AI &amp; Cloud DevFests and a campus game
-            design bootcamp); Co-Head of Videography at TEDxPIEAS 2024 (Best
-            Volunteer); Deputy Director Media at PIEAS Volunteer Society
-            (2023&ndash;2024); Video Editor &amp; YouTube Manager at Muaawin
-            (2023&ndash;2024).
-          </li>
-          <li>
-            <b>Feature_Gamer (2018 &ndash; 2023):</b> Before university
-            engineering, I ran a personal gaming, hardware benchmarking, and
-            tech YouTube channel that reached over 500 subscribers and 200,000+
-            views.
-          </li>
-          <li>
-            <b>Languages:</b> Native Urdu; English (IELTS Academic overall 7.5
-            &mdash; Listening 8.5, Reading 8.0, Writing 7.0, Speaking 6.5).
-          </li>
-          <li>
-            <b>Working habit &amp; coffee:</b> I prefer claims I can defend
-            directly from logs, evaluations, and code over impressive-sounding
-            numbers. At home, my daily coffee routine stays intentionally
-            low-tech: hot water, powdered milk, sugar, instant coffee, and a
-            handheld frother.
-          </li>
-          <li>
-            0 frameworks were used to make this simple responsive website &mdash;
-            pure HTML and CSS (plus a tiny vanilla script for click-to-reveal
-            email), faithfully inspired by
-            <a href="https://karpathy.ai/">karpathy.ai</a>.
-          </li>
-        </ul>
-      </section>
-    </main>
-
-    <footer class="site-footer container">
+    <section id="bio" class="container">
+      <h2 class="ctitle">bio</h2>
       <p>
-        Muhammad Huzaifa &middot; Vehari / Islamabad, Pakistan &middot;
-        <a href="https://github.com/ghost-huzaifa">GitHub</a> &middot;
-        <a href="https://www.linkedin.com/in/muhammad-huzaifa-cs/">LinkedIn</a>
+        Muhammad Huzaifa is a computer science graduate and AI engineer with
+        research experience in multi-agent software generation, low-resource
+        NLP, semantic retrieval, and foundation models. He completed his BS in
+        Computer and Information Sciences at PIEAS (3.94/4.00 CGPA, Gold Medal)
+        and won Best Final-Year Project for CodeCraft. He is the first author of
+        two manuscripts under review. One studies hybrid multi-agent web
+        generation (<i>Journal of Systems and Software</i>), and the other
+        studies Urdu opinion-term extraction with class-weighted multilingual
+        BERT (ICCII). He also co-authored a TechRxiv survey on foundation models
+        and built ARISE for neural academic search. In industry, he is a
+        founding engineer of PrevHealth, where he builds clinical AI evaluation
+        tools and a 21-agent delivery pipeline.
       </p>
-    </footer>
-  </body>
+    </section>
+
+    <section id="featured-work" class="band">
+      <div class="container">
+        <h2 class="ctitle">featured work</h2>
+        <div class="row cards-grid">
+          <article class="card">
+            <a class="card-link" href="https://doi.org/10.20944/preprints202608.1294.v1">
+              <div class="ccimg">
+                <img src="assets/card-codecraft.svg" alt="" width="320" height="180" loading="lazy" />
+              </div>
+              <div class="cdesc">
+                CodeCraft: hybrid template + 6-agent web codegen (preprint)
+              </div>
+            </a>
+          </article>
+
+          <article class="card">
+            <a class="card-link" href="#proj-prevhealth">
+              <div class="ccimg">
+                <img src="assets/card-prevhealth.svg" alt="" width="320" height="180" loading="lazy" />
+              </div>
+              <div class="cdesc">
+                PrevHealth: multi-tenant EHR, clinical AI eval &amp; 21-agent
+                pipeline (details)
+              </div>
+            </a>
+          </article>
+
+          <article class="card">
+            <a class="card-link" href="https://github.com/ghost-huzaifa/ARISE">
+              <div class="ccimg">
+                <img src="assets/card-arise.svg" alt="" width="320" height="180" loading="lazy" />
+              </div>
+              <div class="cdesc">
+                ARISE: federated scholarly search &amp; neural re-rank (GitHub)
+              </div>
+            </a>
+          </article>
+
+          <article class="card">
+            <a class="card-link" href="#proj-urdu-ote">
+              <div class="ccimg">
+                <img src="assets/card-urdu-ote.svg" alt="" width="320" height="180" loading="lazy" />
+              </div>
+              <div class="cdesc">
+                Urdu Opinion Extraction: class-weighted mBERT BIO tagging
+                (summary)
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="focus" class="container">
+      <h2 class="ctitle">research interests &amp; stack</h2>
+      <p>
+        My work and research cover four areas. I build agentic software
+        pipelines that pair deterministic rules and approval gates with LLM
+        agents. I work on dependable clinical AI and EHR systems, with a focus
+        on evaluation, audit logs, and cost accounting. I study low-resource NLP
+        through sequence labelling and dataset work for Urdu. I also enjoy
+        computational science and scalable backend systems.
+      </p>
+
+      <ul class="tul">
+        <li class="til tilb"><a href="#projects">projects</a></li>
+        <li class="til tilb"><a href="#publications">publications</a></li>
+        <li class="til tilb"><a href="#awards">awards</a></li>
+        <li class="til tilb">
+          <a href="https://github.com/ghost-huzaifa">GitHub</a>
+        </li>
+        <li class="til">
+          <a href="https://www.linkedin.com/in/muhammad-huzaifa-cs/">LinkedIn</a>
+        </li>
+      </ul>
+
+      <dl class="stack-list">
+        <dt>Languages</dt>
+        <dd>Python, TypeScript, JavaScript, SQL, C++, C#</dd>
+
+        <dt>Backend &amp; Web</dt>
+        <dd>
+          NestJS, Node.js, FastAPI, Angular 19, Next.js, React, Prisma,
+          Socket.IO, REST APIs, JWT, n8n
+        </dd>
+
+        <dt>Data &amp; Infra</dt>
+        <dd>
+          MySQL, PostgreSQL, Redis, BullMQ, Docker, Docker Compose, AWS,
+          Nginx, Azure DevOps, Prometheus, Loki, Grafana, Playwright
+        </dd>
+
+        <dt>AI &amp; NLP</dt>
+        <dd>
+          LangGraph, Gemini API, OpenAI, Claude Code agent pipelines, BERT /
+          multilingual BERT, Sentence Transformers, BIO tagging, semantic
+          retrieval, adversarial LLM evaluation
+        </dd>
+
+        <dt>Clinical Interop</dt>
+        <dd>
+          FHIR (Observation, DiagnosticReport, Patient), SNOMED CT, LOINC,
+          UCUM, ICD-10, EZClaim workflows, transaction-aware audit logging,
+          RBAC &amp; MFA
+        </dd>
+
+        <dt>Embedded &amp; Other</dt>
+        <dd>
+          ESP32, Arduino, MQTT / HTTP, ThingSpeak telemetry, Unity &amp;
+          Android (C#), WordPress, video production
+        </dd>
+      </dl>
+    </section>
+
+    <section id="awards" class="band">
+      <div class="container">
+        <h2 class="ctitle">awards &amp; distinctions</h2>
+        <ul class="nodot">
+          <li>
+            <span class="award-date">2026</span>
+            <b>Gold Medal</b>, Department of Computer and Information
+            Sciences, PIEAS
+          </li>
+          <li>
+            <span class="award-date">2026</span>
+            <b>Certificate of Merit</b>, PIEAS (CGPA above 3.75 with zero
+            repeated or failed courses)
+          </li>
+          <li>
+            <span class="award-date">2026</span>
+            <b>Best Final-Year Project</b> for <i>CodeCraft</i>, PIEAS Career
+            Fair and Open House
+          </li>
+          <li>
+            <span class="award-date">2026</span>
+            <b>First Position</b>, Speed Programming Competition, IEEE ISYWSC
+            2026
+          </li>
+          <li>
+            <span class="award-date">2024</span>
+            <b>Best Volunteer</b>, TEDxPIEAS (Co-Head of Videography &amp;
+            media-team leadership)
+          </li>
+          <li>
+            <span class="award-date">Merit</span>
+            <b>Prime Minister's Youth Programme Laptop</b>, awarded for
+            academic performance
+          </li>
+          <li>
+            <span class="award-date">2023</span>
+            <b>First Position</b>, Interdepartmental Valorant Competition,
+            PIEAS Sports Week (Fall 2023)
+          </li>
+          <li>
+            <span class="award-date">2022</span>
+            <b>First Position</b>, WordPress Design Competition, IEEE PIEAS
+            (Nov 2022)
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="container">
+      <h2 class="ctitle">projects</h2>
+
+      <article class="project" id="proj-codecraft">
+        <div class="pico">
+          <img src="assets/card-codecraft.svg" alt="CodeCraft hybrid code generation schematic" width="142" height="80"
+            loading="lazy" />
+        </div>
+        <div class="pdesc">
+          <a href="https://doi.org/10.20944/preprints202608.1294.v1">CodeCraft</a>
+          is my BS thesis and won Best Final-Year Project at PIEAS. I built it
+          as an industrial project with Cognitive Healthcare International. It
+          pairs deterministic templates with six specialised LLM agents in
+          LangGraph. The pipeline handles requirements analysis, schema design,
+          NestJS backends, Next.js frontends, and Docker setup. The preprint
+          came out in August 2026, and the manuscript is under review at the
+          <i>Journal of Systems and Software</i>.
+        </div>
+        <div class="pend"></div>
+      </article>
+
+      <article class="project" id="proj-prevhealth">
+        <div class="pico">
+          <img src="assets/card-prevhealth.svg" alt="PrevHealth EHR and agentic pipeline schematic" width="142"
+            height="80" loading="lazy" />
+        </div>
+        <div class="pdesc">
+          <b>PrevHealth</b> (formerly PrevCare) is a multi-tenant clinic and EHR
+          platform that I helped build from its early foundations. It now has
+          110+ backend modules and ~140 database models. I built order-to-result
+          and specimen workflows (SNOMED CT, LOINC, UCUM, ICD-10, and
+          FHIR-aligned Observations) along with EZClaim billing and insurance
+          eligibility. I also built transaction-aware audit logs,
+          permission-based access control, shared calendars, and patient
+          portals. On the AI side, I added adversarial LLM checks for clinical
+          notes, token cost tracking, and a 21-agent internal delivery pipeline.
+        </div>
+        <div class="pend"></div>
+      </article>
+
+      <article class="project" id="proj-arise">
+        <div class="pico">
+          <img src="assets/card-arise.svg" alt="ARISE federated search and cross-encoder pipeline" width="142"
+            height="80" loading="lazy" />
+        </div>
+        <div class="pdesc">
+          <a href="https://github.com/ghost-huzaifa/ARISE">ARISE</a> is an
+          independent paper search engine for long-tail natural-language
+          questions. It runs on Python, PyTorch, FastAPI, and Next.js 14. First,
+          it extracts candidates with KeyBERT across arXiv and OpenAlex (250M+
+          works). Then a local cross-encoder
+          (<code>ms-marco-MiniLM-L-6-v2</code>) re-ranks them on Apple Silicon
+          MPS in under 120 ms per query. On a self-run 30-query benchmark across
+          six CS and biomedical domains (900 papers), ARISE scored 0.970 Strict
+          Precision@10 vs. 0.917 for Google Scholar. It also reached 1.000 vs.
+          0.940 top-10 coverage and 0.995 vs. 0.991 NDCG@10.
+        </div>
+        <div class="pend"></div>
+      </article>
+
+      <article class="project" id="proj-urdu-ote">
+        <div class="pico">
+          <img src="assets/card-urdu-ote.svg" alt="Urdu opinion term extraction BIO tagging diagram" width="142"
+            height="80" loading="lazy" />
+        </div>
+        <div class="pdesc">
+          <b>Urdu Opinion Term Extraction</b> frames explicit Urdu opinion
+          extraction as 3-class BIO token classification. The dataset has 5,000
+          annotated Urdu sentences from product reviews, movie reviews, and
+          social or political commentary. We fine-tuned
+          <code>bert-base-multilingual-uncased</code> with fixed class-weighted
+          cross-entropy to counter the majority Outside (O) class. In a single
+          test run, it got 95.9% token accuracy and 0.91 token-level macro-F1
+          (vs. 0.79 for an internal Bi-LSTM baseline and 0.75 for unweighted
+          mBERT). The manuscript is under review at ICCII.
+        </div>
+        <div class="pend"></div>
+      </article>
+
+      <article class="project" id="proj-iot">
+        <div class="pico">
+          <img src="assets/proj-iot.svg" alt="IoT environmental monitoring sensor node and ThingSpeak chart" width="120"
+            height="80" loading="lazy" />
+        </div>
+        <div class="pdesc">
+          <b>IoT Environmental Monitoring &amp; Alert System</b> was my final
+          project for STCIS (Practical Internet of Things) at PIEAS. I wired
+          gas and climate sensors to ESP32 and Arduino boards to measure
+          CO<sub>2</sub>, CO, humidity, and temperature. The device sent live
+          readings to a ThingSpeak dashboard and triggered alerts there.
+        </div>
+        <div class="pend"></div>
+      </article>
+
+      <article class="project" id="proj-jungle-defense">
+        <div class="pico">
+          <img src="assets/proj-jungle-defense.svg" alt="Jungle Defense 2D tower defence lane and turret schematic"
+            width="120" height="80" loading="lazy" />
+        </div>
+        <div class="pdesc">
+          <b>Jungle Defense</b> is a 2D hyper-casual tower-defence Android
+          game written in Unity and C#. I built it during my summer 2023
+          apprenticeship at Mindstorm Studios in Lahore. I worked as a
+          programmer on a cross-functional game-jam team under tight deadlines.
+        </div>
+        <div class="pend"></div>
+      </article>
+    </section>
+
+    <section id="publications" class="container">
+      <h2 class="ctitle">publications &amp; preprints</h2>
+
+      <div class="pub">
+        <div class="pub-title">
+          <a href="https://doi.org/10.20944/preprints202608.1294.v1">Hybrid Multi-Agent Framework for Enterprise Web
+            Application
+            Generation</a>
+        </div>
+        <div class="pub-venue">
+          Submitted to Journal of Systems and Software (Preprint, Aug 2026)
+        </div>
+        <div class="pub-authors">
+          <b>Muhammad Huzaifa</b>, Abdul Rehman, Mubashar Iqbal, Asifullah
+          Khan
+        </div>
+      </div>
+
+      <div class="pub">
+        <div class="pub-title">
+          Opinion Term Extraction in Urdu Using Class-Weighted Multilingual
+          BERT
+        </div>
+        <div class="pub-venue">
+          Submitted to International Conference on Computing, Intelligence and
+          Innovation (ICCII)
+        </div>
+        <div class="pub-authors">
+          <b>Muhammad Huzaifa</b>, Abdul Rehman, Ijaz Hussain
+        </div>
+      </div>
+
+      <div class="pub">
+        <div class="pub-title">
+          <a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.176834456.68708065/v1">A Survey of the Recent
+            Foundation Models Based on Their
+            Architectural and Learning Strategies</a>
+        </div>
+        <div class="pub-venue">TechRxiv Preprint, Jan 2026</div>
+        <div class="pub-authors">
+          Asifullah Khan, Adnan Ijaz, Muhammad Hammad Tahir, Abdul Rehman,
+          Aqsa Asif, Shahzaib Khan, <b>Muhammad Huzaifa</b>, et al.
+        </div>
+      </div>
+    </section>
+
+    <section id="misc" class="container">
+      <h2 class="ctitle">misc unsorted</h2>
+      <ul class="misc-list">
+        <li>
+          I founded the PIEAS E-Gaming Club and led it as President (Jan 2024 to
+          Sep 2025) for a community of 250+ members. We ran
+          <i>Ultimate Showdown</i> (50+ participants) and the
+          <i>Ramadan Valorant Cup</i>, after I won the Fall 2023
+          interdepartmental Valorant tournament.
+        </li>
+        <li>
+          At GDSC PIEAS, I was Media Team Member (2022 to 2023) and Game
+          Development Lead (2023 to 2024). I helped run AI DevFest, Cloud
+          DevFest, and a campus game design bootcamp. I also co-led videography
+          at TEDxPIEAS 2024 (Best Volunteer), worked as Deputy Director Media at
+          PIEAS Volunteer Society (2023 to 2024), and handled video editing and
+          YouTube management at Muaawin (2023 to 2024).
+        </li>
+        <li>
+          Before university, I ran a gaming, benchmarking, and tech YouTube
+          channel called Feature_Gamer (2018 to 2023). It grew past 500
+          subscribers and 200,000+ views.
+        </li>
+        <li>
+          Urdu is my native language. I also took IELTS Academic in English and
+          scored 7.5 overall (Listening 8.5, Reading 8.0, Writing 7.0, Speaking
+          6.5).
+        </li>
+        <li>
+          I used 0 frameworks to build this responsive website. It runs on plain
+          HTML, CSS, and a small vanilla scripts for email reveal and the light/dark toggle, inspired by my OG
+          <a href="https://karpathy.ai/">karpathy.ai</a>.
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>
+      Muhammad Huzaifa &middot; Vehari / Islamabad, Pakistan &middot;
+      <a href="https://github.com/ghost-huzaifa">GitHub</a> &middot;
+      <a href="https://www.linkedin.com/in/muhammad-huzaifa-cs/">LinkedIn</a>
+    </p>
+  </footer>
+</body>
+
 </html>

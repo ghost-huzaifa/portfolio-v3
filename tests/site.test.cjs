@@ -124,7 +124,7 @@ test("all local assets exist on disk and images specify dimensions, alt, and pri
     assert.match(tag, /\bheight="\d+"/, `Image missing height attribute: ${tag}`);
   }
 
-  const heroImg = imgTags.find((tag) => tag.includes("assets/portrait-graduation.jpg"));
+  const heroImg = imgTags.find((tag) => tag.includes("assets/portrait-suit.jpg"));
   assert.ok(heroImg, "Hero portrait image must exist");
   assert.match(heroImg, /\bfetchpriority="high"/);
   assert.doesNotMatch(heroImg, /\bloading="lazy"/);
@@ -155,7 +155,8 @@ test("enforces Master Scholarship Profile factual guardrails and omits private/r
     assert.doesNotMatch(html, pattern, `Forbidden or sensitive string matched: ${pattern}`);
   }
 
-  assert.match(html, /Hybrid Multi-Agent Framework for Enterprise Web Application\s+Generation/);
-  assert.match(html, /Opinion Term Extraction in Urdu Using Class-Weighted Multilingual\s+BERT/);
-  assert.match(html, /A Survey of the Recent Foundation Models Based on Their\s+Architectural and Learning Strategies/);
+  const flatHtml = html.replace(/\s+/g, " ");
+  assert.match(flatHtml, /Hybrid Multi-Agent Framework for Enterprise Web Application Generation/);
+  assert.match(flatHtml, /Opinion Term Extraction in Urdu Using Class-Weighted Multilingual BERT/);
+  assert.match(flatHtml, /A Survey of the Recent Foundation Models Based on Their Architectural and Learning Strategies/);
 });

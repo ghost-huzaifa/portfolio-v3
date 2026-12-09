@@ -12,6 +12,54 @@
   --venue: #007a00;
   --link: #0000ee;
   --visited: #551a8b;
+  --rule: rgba(0, 0, 0, 0.75);
+  color-scheme: light;
+}
+
+/* Dark theme; screen only so printing stays dark-on-white */
+@media screen {
+  :root[data-theme="dark"] {
+    --bg: #121212;
+    --band: #1c1c1c;
+    --text: #e2e2e2;
+    --muted: #a3a3a3;
+    --timespan: #9a9a9a;
+    --line: #444444;
+    --border: #333333;
+    --border-subtle: #2a2a2a;
+    --pub-border: #666666;
+    --thumb-border: #555555;
+    --venue: #5fd35f;
+    --link: #8ab4f8;
+    --visited: #c58af9;
+    --rule: rgba(255, 255, 255, 0.5);
+    color-scheme: dark;
+  }
+
+  /* greyscale icons: flip to light */
+  :root[data-theme="dark"] .iico {
+    filter: invert(1);
+  }
+
+  /* bright logo/card images: soften against the dark page */
+  :root[data-theme="dark"] .ico img,
+  :root[data-theme="dark"] .card img,
+  :root[data-theme="dark"] .pico img {
+    filter: brightness(0.85);
+  }
+}
+
+#theme-toggle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  color: var(--text);
+}
+
+@media print {
+  #theme-toggle {
+    display: none;
+  }
 }
 
 body {
@@ -217,7 +265,7 @@ hr {
   background-image: linear-gradient(
     to right,
     rgba(0, 0, 0, 0),
-    rgba(0, 0, 0, 0.75),
+    var(--rule),
     rgba(0, 0, 0, 0)
   );
   padding: 0;
@@ -225,23 +273,41 @@ hr {
   border: 0;
 }
 
-/* Reverse-chronological timeline */
-.entry {
+/* Parallel work & research timelines */
+.timelines {
   display: grid;
-  grid-template-columns: 92px 84px minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 56px;
+  row-gap: 40px;
+  align-items: start;
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 
-.timespan {
-  grid-column: 1;
-  font-size: 14px;
-  text-align: right;
-  padding-right: 12px;
-  color: var(--timespan);
-  white-space: nowrap;
+@media (min-width: 1180px) {
+  .container.timelines {
+    width: 1120px;
+    column-gap: 68px;
+  }
+}
+
+.timeline-title {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0 0 24px 0;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 68px minmax(0, 1fr);
+  column-gap: 14px;
 }
 
 .ico {
-  grid-column: 2;
+  grid-column: 1;
+  grid-row: 1 / span 2;
   border-left: 2px solid var(--line);
   position: relative;
 }
@@ -249,14 +315,14 @@ hr {
 .ico img {
   display: block;
   border-radius: 6px;
-  width: 56px;
-  height: 56px;
-  margin-left: 12px;
+  width: 42px;
+  height: 42px;
+  margin-left: 14px;
 }
 
 .entry-dot {
   position: absolute;
-  top: 0;
+  top: 2px;
   left: -8px;
   width: 10px;
   height: 10px;
@@ -265,11 +331,25 @@ hr {
   border: 2px solid var(--bg);
 }
 
+.timespan {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: 13.5px;
+  text-align: left;
+  color: var(--timespan);
+  margin-bottom: 6px;
+}
+
 .desc {
-  grid-column: 3;
-  font-size: 16.5px;
-  padding-left: 16px;
-  padding-bottom: 22px;
+  grid-column: 2;
+  grid-row: 2;
+  font-size: 15px;
+  line-height: 1.5;
+  padding-bottom: 28px;
+}
+
+.entry:last-child .desc {
+  padding-bottom: 6px;
 }
 
 .desc p {
@@ -280,42 +360,18 @@ hr {
   margin-bottom: 0;
 }
 
+.desc p.role {
+  margin-bottom: 8px;
+}
+
 .desc code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.9em;
 }
 
-@media (max-width: 767px) {
-  .entry {
-    grid-template-columns: 74px minmax(0, 1fr);
-    column-gap: 10px;
-  }
-
-  .ico {
-    grid-column: 1;
-    grid-row: 1 / span 2;
-  }
-
-  .ico img {
-    width: 48px;
-    height: 48px;
-    margin-left: 10px;
-  }
-
-  .timespan {
-    grid-column: 2;
-    grid-row: 1;
-    text-align: left;
-    padding-right: 0;
-    margin-bottom: 4px;
-  }
-
-  .desc {
-    grid-column: 2;
-    grid-row: 2;
-    padding-left: 0;
-    padding-bottom: 20px;
-    font-size: 15.5px;
+@media (max-width: 900px) {
+  .timelines {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -411,7 +467,7 @@ hr {
 }
 
 .tilb {
-  border-right: 1px solid #cccccc;
+  border-right: 1px solid var(--line);
 }
 
 .stack-list {
@@ -576,4 +632,9 @@ hr {
   a {
     color: inherit;
   }
+}
+
+/* circular badge logo: round off its white square corners */
+.ico img.logo-round {
+  border-radius: 50%;
 }

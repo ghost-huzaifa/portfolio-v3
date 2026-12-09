@@ -28,7 +28,7 @@
     const note = doc.createElement("span");
     note.className = "email-note";
     note.textContent =
-      "Happy to hear about research collaborations, graduate opportunities, and AI systems engineering.";
+      "Feel free to write about research, graduate positions, or AI engineering.";
 
     container.replaceChildren(link, doc.createElement("br"), note);
   }
